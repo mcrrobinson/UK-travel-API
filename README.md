@@ -1,5 +1,5 @@
-# API-WebAPI-Template
-A template of communication between API and Web server in GoLang.
+# UK Travel API (Covid)
+Website to show the countries in which you're allowed to visit during covid mapped.
 
 ## Windows
 You'll need GoLang, to install it for linux follow the article here:
